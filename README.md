@@ -63,6 +63,13 @@ crop-yield-predictor/
 | HTML/CSS       | Frontend UI                   |
 | NumPy          | Numeric operations            |
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+
 ---
 
 ## 🛠 Installation
@@ -98,15 +105,15 @@ Visit `http://127.0.0.1:5000` in your browser.
 
 ## 📸 Screenshots
 
-### 🖼️ Input Form
-
 **Inputs**:
 - Annual Rainfall (e.g., 1200)
 - Fertilizer Use (e.g., 80)
 - Pesticide Use (e.g., 4.5)
+<img width="1366" height="768" alt="input" src="https://github.com/user-attachments/assets/22a8fb64-9ef4-4add-8875-232082426dc2" />
 
 **Output**:
 - Predicted Yield (e.g., 2.84 tonnes/ha)
+<img width="1366" height="768" alt="output" src="https://github.com/user-attachments/assets/2b9f6192-8ab8-4950-9012-cb8ce7c91507" />
 
 ---
 
