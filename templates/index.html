@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Crop Yield Prediction</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>🌾 Crop Yield Predictor</h1>
+    <form method="POST">
+      <label>Annual Rainfall (mm):</label>
+      <input type="number" name="rainfall" step="0.1" required>
+
+      <label>Fertilizer Use (kg/ha):</label>
+      <input type="number" name="fertilizer" step="0.1" required>
+
+      <label>Pesticide Use (kg/ha):</label>
+      <input type="number" name="pesticide" step="0.1" required>
+
+      <button type="submit">Predict Yield</button>
+    </form>
+
+    {% if prediction is not none %}
+      <div class="result">
+        Predicted Yield: <strong>{{ prediction }} tonnes/ha</strong>
+      </div>
+    {% endif %}
+  </div>
+</body>
+</html>
