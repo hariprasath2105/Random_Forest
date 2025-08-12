@@ -1,17 +1,17 @@
 
-# 🌾 Crop Yield Prediction App
+# Crop Yield Prediction App
 
 A web application built using **Python, Flask, HTML, CSS**, and **Random Forest** that predicts crop yield based on **annual rainfall, fertilizer usage, and pesticide usage**.
 
 ---
 
-## 🧠 Overview
+## Overview
 
 This project demonstrates a real-world use case of **Random Forest Regression** in Agriculture and Environmental Science. It uses a cleaned single-dataset approach to predict **crop yield (tonnes per hectare)** based on key environmental factors.
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```
 crop-yield-predictor/
@@ -29,7 +29,7 @@ crop-yield-predictor/
 
 ---
 
-## 🧪 Dataset
+## Dataset
 
 **File**: `crop_yield.csv`
 
@@ -43,7 +43,7 @@ crop-yield-predictor/
 
 ---
 
-## 🚀 Features
+## Features
 
 - Predict crop yield based on 3 environmental inputs.
 - Fully interactive web app with a colorful, modern UI.
@@ -52,7 +52,7 @@ crop-yield-predictor/
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
 | Technology     | Use                          |
 |----------------|-------------------------------|
@@ -72,7 +72,7 @@ crop-yield-predictor/
 
 ---
 
-## 🛠 Installation
+## Installation
 
 ### Step 1: Clone the Repository
 ```bash
@@ -92,7 +92,7 @@ python model.py
 
 ---
 
-## 💡 Usage
+## How to run
 
 Start the Flask web server:
 ```bash
@@ -103,7 +103,7 @@ Visit `http://127.0.0.1:5000` in your browser.
 
 ---
 
-## 📸 Screenshots
+## Screenshots
 
 **Inputs**:
 - Annual Rainfall (e.g., 1200)
@@ -114,12 +114,5 @@ Visit `http://127.0.0.1:5000` in your browser.
 **Output**:
 - Predicted Yield (e.g., 2.84 tonnes/ha)
 <img width="1366" height="768" alt="output" src="https://github.com/user-attachments/assets/2b9f6192-8ab8-4950-9012-cb8ce7c91507" />
-
----
-
-## 🙋‍♂️ Author
-
-**Hari Prasath S**  
-[GitHub Profile](https://github.com/hariprasath2105)
 
 ---
